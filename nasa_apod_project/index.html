@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore NASA's Astronomy Picture of the Day.">
+  <title>Cosmic Lens | NASA Astronomy Picture of the Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Cosmic Lens home">
+      <span class="brand-mark">✦</span>
+      <span>COSMIC<span class="brand-light">LENS</span></span>
+    </a>
+    <span class="header-note"><span class="live-dot"></span> POWERED BY NASA</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">A WINDOW TO THE UNIVERSE</p>
+      <h1>One universe.<br><span>Infinite wonders.</span></h1>
+      <p class="hero-copy">Explore the cosmos, one day at a time. Discover the image NASA's astronomers selected for any date.</p>
+    </section>
+
+    <section class="search-panel" aria-labelledby="search-heading">
+      <div class="search-copy">
+        <span class="section-kicker">YOUR DAILY DOSE OF SPACE</span>
+        <h2 id="search-heading">Travel through time</h2>
+        <p>Choose a date and uncover a moment in the universe.</p>
+      </div>
+      <form id="search-form">
+        <label for="search-input">SELECT A DATE</label>
+        <div class="form-controls">
+          <input type="date" id="search-input" name="date" required>
+          <button type="submit"><span>Explore date</span><span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </section>
+
+    <div class="content-grid">
+      <section class="main-content" aria-live="polite">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">THE UNIVERSE, TODAY</span>
+            <h2>Today's discovery</h2>
+          </div>
+          <span class="date-chip" id="display-date">LOADING DATE</span>
+        </div>
+        <section id="current-image-container" aria-label="Astronomy picture of the day">
+          <div class="loading-state"><span class="loader"></span><p>Receiving signals from space…</p></div>
+        </section>
+      </section>
+
+      <aside class="history-panel">
+        <div class="history-heading">
+          <div>
+            <span class="section-kicker">YOUR COLLECTION</span>
+            <h2>Search history</h2>
+          </div>
+          <span class="history-count" id="history-count">0</span>
+        </div>
+        <p class="history-description">Your previously explored dates, saved for your next visit.</p>
+        <ul id="search-history">
+          <li class="empty-history">Your discoveries will appear here.</li>
+        </ul>
+        <p class="history-footnote">Saved on this device · <span>Local storage</span></p>
+      </aside>
+    </div>
+
+    <footer>
+      <span>✦ KEEP LOOKING UP</span>
+      <span>Imagery and data provided by NASA's APOD API</span>
+    </footer>
+  </main>
+</body>
+</html>
